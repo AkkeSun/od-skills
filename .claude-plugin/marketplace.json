@@ -1,0 +1,19 @@
+{
+  "name": "od-skills",
+  "owner": {
+    "name": "od",
+    "email": "akkessun@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "hexagonal-architecture",
+      "description": "This skill is for developing and testing a Spring Boot project that applies Hexagonal Architecture",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./hexagonal-architecture/dev",
+        "./hexagonal-architecture/test"
+      ]
+    }
+  ]
+}
